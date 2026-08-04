@@ -1,0 +1,102 @@
+{
+  "login": {
+    "title": "Aura Care",
+    "subtitle": "ระบบดูแลผู้สูงอายุอัจฉริยะ",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "loginBtn": "เข้าสู่ระบบ",
+    "register": "สมัครสมาชิกใหม่",
+    "forgotPassword": "ลืมรหัสผ่าน?",
+    "errorEmpty": "กรุณากรอกข้อมูลให้ครบถ้วน",
+    "fillTestAccount": "🔑 กดเติมข้อมูลบัญชีทดสอบ (test@auracare.com)",
+    "fillNewAccount": "✨ บัญชีใหม่ (0 อุปกรณ์)"
+  },
+  "register": {
+    "title": "สมัครสมาชิกใหม่",
+    "subtitle": "ลงทะเบียนบัญชีสำหรับผู้ดูแล Aura Care",
+    "username": "ชื่อผู้ใช้งาน",
+    "email": "อีเมล",
+    "password": "รหัสผ่าน",
+    "confirmPassword": "ยืนยันรหัสผ่าน",
+    "submitBtn": "ยืนยันการสมัครสมาชิก",
+    "alreadyHaveAccount": "มีบัญชีอยู่แล้ว? เข้าสู่ระบบ",
+    "errorPasswordMismatch": "รหัสผ่านทั้งสองช่องไม่ตรงกัน",
+    "success": "สมัครสมาชิกสำเร็จ! กำลังเข้าสู่ระบบ..."
+  },
+  "sidebar": {
+    "myDevices": "อุปกรณ์ของฉัน",
+    "appSettings": "ตั้งค่าแอปพลิเคชัน",
+    "editProfile": "แก้ไขโปรไฟล์",
+    "mainNav": "เมนูหลัก",
+    "logout": "ออกจากระบบ",
+    "login": "เข้าสู่ระบบ",
+    "generalUser": "ผู้ใช้งานทั่วไป",
+    "notLoggedIn": "ยังไม่ได้เข้าสู่ระบบ",
+    "mainCaregiver": "ผู้ดูแลหลัก"
+  },
+  "dashboard": {
+    "title": "อุปกรณ์ของฉัน",
+    "welcome": "ยินดีต้อนรับ",
+    "emptyDevices": "ยังไม่มีอุปกรณ์ที่ลงทะเบียนไว้",
+    "emptySubtitle": "คุณยังไม่มีอุปกรณ์เซนเซอร์ในระบบ กดปุ่มด้านล่างเพื่อทำการติดตั้ง",
+    "addDevice": "เพิ่มอุปกรณ์ใหม่",
+    "noPerson": "⚪ ไม่มีคนอยู่",
+    "normal": "🟢 มีคนอยู่ปกติ",
+    "fallWarning": "🟡 ตรวจพบคนล้ม!",
+    "fallEmergency": "🔴 คนล้มเกิน 20 วินาที!",
+    "loginPrompt": "กรุณาเข้าสู่ระบบเพื่อจัดการอุปกรณ์ของคุณ"
+  },
+  "appSettings": {
+    "title": "ตั้งค่าแอปพลิเคชัน",
+    "language": "ภาษา",
+    "languageSubtitle": "สลับภาษาการใช้งานของแอปพลิเคชัน",
+    "thai": "🇹🇭 ภาษาไทย",
+    "english": "🇬🇧 English",
+    "testNotification": "ทดสอบการแจ้งเตือน",
+    "testNotificationSubtitle": "เลือกรูปแบบการทดสอบที่ต้องการใช้งาน แล้วกดปุ่มทดสอบแจ้งเตือนด้านล่าง",
+    "testText": "ทดสอบข้อความแจ้งเตือน",
+    "testSound": "ทดสอบเสียงแจ้งเตือน",
+    "btnTest": "🔔 กดเพื่อทดสอบแจ้งเตือน",
+    "theme": "ธีมของระบบ",
+    "themeLight": "☀️ สว่าง",
+    "themeDark": "🌙 มืด",
+    "themeSystem": "💻 ตามระบบ"
+  },
+  "editProfile": {
+    "title": "แก้ไขโปรไฟล์",
+    "changePhoto": "เปลี่ยนรูปโปรไฟล์",
+    "chooseAvatar": "เลือกรูปภาพหรือไอคอนโปรไฟล์",
+    "pickFromGallery": "🖼️ เลือกรูปภาพจากคลังในเครื่อง",
+    "presetAvatars": "หรือเลือกจากไอคอนระบบ:",
+    "username": "ชื่อผู้ใช้งาน",
+    "email": "อีเมล",
+    "newPassword": "รหัสผ่านใหม่",
+    "confirmNewPassword": "ยืนยันรหัสผ่านใหม่",
+    "saveBtn": "บันทึกการแก้ไข",
+    "successAlert": "บันทึกการแก้ไขโปรไฟล์เรียบร้อยแล้ว",
+    "passwordMismatch": "รหัสผ่านใหม่ทั้งสองช่องไม่ตรงกัน"
+  },
+  "deviceDetail": {
+    "deviceName": "ชื่ออุปกรณ์",
+    "location": "สถานที่ติดตั้ง",
+    "elapsedTime": "จับเวลาการล้มสะสม",
+    "seconds": "วินาที",
+    "everythingNormal": "✨ ทุกอย่างยังปกติ",
+    "testSensor": "🧪 ทดสอบเปลี่ยนสถานะเซนเซอร์",
+    "noPersonBtn": "ไม่มีคน",
+    "normalBtn": "คนเดินปกติ",
+    "testFallBtn": "ทดสอบล้ม",
+    "callHelp": "🆘 ขอความช่วยเหลือ",
+    "deleteDevice": "ลบอุปกรณ์ออกจากเครื่อง",
+    "renameTitle": "เปลี่ยนชื่ออุปกรณ์",
+    "cancel": "ยกเลิก",
+    "save": "บันทึกชื่อใหม่"
+  },
+  "common": {
+    "cancel": "ยกเลิก",
+    "confirm": "ยืนยัน",
+    "alertTitle": "แจ้งเตือนฉุกเฉิน!",
+    "callEmergency": "โทรเบอร์ฉุกเฉิน",
+    "dismiss": "รับทราบเหตุการณ์"
+  }
+}

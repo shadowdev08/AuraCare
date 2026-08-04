@@ -1,0 +1,102 @@
+{
+  "login": {
+    "title": "Aura Care",
+    "subtitle": "Intelligent Elderly Care System",
+    "email": "Email",
+    "password": "Password",
+    "loginBtn": "Log In",
+    "register": "Create New Account",
+    "forgotPassword": "Forgot Password?",
+    "errorEmpty": "Please fill in all fields",
+    "fillTestAccount": "🔑 Fill Test Account (test@auracare.com)",
+    "fillNewAccount": "✨ New Account (0 devices)"
+  },
+  "register": {
+    "title": "Create Account",
+    "subtitle": "Register account for Aura Caregiver",
+    "username": "Username",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "submitBtn": "Complete Registration",
+    "alreadyHaveAccount": "Already have an account? Log In",
+    "errorPasswordMismatch": "Passwords do not match",
+    "success": "Registration successful! Logging in..."
+  },
+  "sidebar": {
+    "myDevices": "My Devices",
+    "appSettings": "App Settings",
+    "editProfile": "Edit Profile",
+    "mainNav": "Main Menu",
+    "logout": "Log Out",
+    "login": "Log In",
+    "generalUser": "Guest User",
+    "notLoggedIn": "Not Logged In",
+    "mainCaregiver": "Primary Caregiver"
+  },
+  "dashboard": {
+    "title": "My Devices",
+    "welcome": "Welcome",
+    "emptyDevices": "No registered devices yet",
+    "emptySubtitle": "You don't have any sensors registered. Tap the button below to add a new device.",
+    "addDevice": "Add New Device",
+    "noPerson": "⚪ No Person Detected",
+    "normal": "🟢 Normal Motion",
+    "fallWarning": "🟡 Fall Detected!",
+    "fallEmergency": "🔴 Fall Emergency (>20s)!",
+    "loginPrompt": "Please log in to manage your devices"
+  },
+  "appSettings": {
+    "title": "App Settings",
+    "language": "Language",
+    "languageSubtitle": "Switch application interface language",
+    "thai": "🇹🇭 ภาษาไทย",
+    "english": "🇬🇧 English",
+    "testNotification": "Notification Testing",
+    "testNotificationSubtitle": "Select test options below and press the test button",
+    "testText": "Test Push Notification Text",
+    "testSound": "Test Siren Sound",
+    "btnTest": "🔔 Test Notification",
+    "theme": "System Theme",
+    "themeLight": "☀️ Light",
+    "themeDark": "🌙 Dark",
+    "themeSystem": "💻 System Default"
+  },
+  "editProfile": {
+    "title": "Edit Profile",
+    "changePhoto": "Change Profile Photo",
+    "chooseAvatar": "Select Profile Photo or Icon",
+    "pickFromGallery": "🖼️ Pick Photo from Device Gallery",
+    "presetAvatars": "Or select from preset icons:",
+    "username": "Username",
+    "email": "Email Address",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "saveBtn": "Save Changes",
+    "successAlert": "Profile updated successfully",
+    "passwordMismatch": "New passwords do not match"
+  },
+  "deviceDetail": {
+    "deviceName": "Device Name",
+    "location": "Installation Location",
+    "elapsedTime": "Elapsed Fall Time",
+    "seconds": "seconds",
+    "everythingNormal": "✨ Everything Normal",
+    "testSensor": "🧪 Test Sensor Status",
+    "noPersonBtn": "No Person",
+    "normalBtn": "Normal",
+    "testFallBtn": "Test Fall",
+    "callHelp": "🆘 Request Assistance",
+    "deleteDevice": "Delete Device",
+    "renameTitle": "Rename Device",
+    "cancel": "Cancel",
+    "save": "Save New Name"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "alertTitle": "EMERGENCY ALERT!",
+    "callEmergency": "Call Emergency Contact",
+    "dismiss": "Acknowledge"
+  }
+}
